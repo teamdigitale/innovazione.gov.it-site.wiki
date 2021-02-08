@@ -9,6 +9,10 @@ Questo componente viene inserito in diversi contesti, per esempio nell'indice de
 
 Il partial si chiama `_sticky-anchor.html.slim` e si presenta così:
 
+## Variabili
+
+La prima cosa che troviamo in testa al file sono le variabili:
+
 ``` ruby
 ruby:
   page ||= nil
@@ -36,3 +40,26 @@ Descriviamo queste variabili:
 - **any_title_present**: Definisce se, per le pagine, sia presente almeno un titolo, così da non mostrare l'aside nel caso non ci fossero *ancore*.
 
 Il loop dopo controlla tra i titoli dei blocchi e, in caso trovasse almeno un titolo, aggiorna la variabile **any_title_present**.
+
+## Contenuto condiviso
+Essendo fondamentalmente due componenti diverss, lo slim cambierà sostanzialmente, ma la parte di contenuti è condivisa dalla variabile `content`, che usa il metodo `capture` per immagazzinare dello slim che verrà usato in entrambi i componenti.
+
+``` ruby
+- content = capture
+  - if categories.present?
+    - categories.each do |cat|
+      li.nav-item
+        = link_to cat.name,
+          "##{cat.slug}",
+          class: "nav-link pr-4",
+          tabindex: "-1"
+
+  - else
+    - page.content_blocks.each do |block|
+      - if block.respond_to?(:text_title) && block.text_title.present?
+        li.nav-item
+          = link_to block.text_title,
+            "##{anchor_id(block.text_title)}",
+            class: "nav-link pr-4",
+            tabindex: "-1"
+```
