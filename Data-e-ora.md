@@ -5,7 +5,7 @@ GLi oggetti Data che venngono forniti dal CMS, sono gestiti generalmente tramite
 - date: l'oggetto data (obbligatorio)
 - show_time: true (opzionale)
   
-```slim
+```ruby
 = partial "partials/formatted-date",
            locals: {date: announcement.updated_at}
 ```
