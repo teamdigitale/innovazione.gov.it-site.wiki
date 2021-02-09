@@ -1,11 +1,13 @@
-## I componenti della agenda del ministro sono:
+# Agenda del ministro
+
+I componenti della agenda del ministro sono:
 1. La sezione agenda presente nella homepage a nella pagina ministro
 2. La pagina agenda con l'eleco degli eventi organizzati per mese a partire dal mese corrente
 3. La pagina archivio con l'elenco degli eventi organizzati per mese iniziando dal mese corrente e indietro nel tempo
 4. Le pagine dei singoli eventi
 
 ## Sezione Agenda
-Il codice per questa sezione si trova nel partial "partials/schedule". La parte in alto di questa sezione fa visualizzare 8 date facendo un loop sulla collezione `dates_shown` definita in `config.rb`. La collezione contiene 8 elementi, ogni uno è una stringa che rappresenta una data per la quale c'è almeno un evento nella agenda. All'indice `3` si trova la data più vicina al giorno corrente , mentre i tre elementi precedenti hanno le tre date precedenti a quella centrale, e i 4 elementi alla fine della collezioni sono le quattro date successive a quella centrale.
+Il codice per questa sezione si trova nel partial "partials/schedule". La parte in alto di questa sezione fa visualizzare dei tab con un massimo di 8 date facendo un loop sulla collezione `dates_shown` definita in `config.rb`. La collezione contiene fino a 8 elementi, ogni uno è una stringa che rappresenta una data per la quale c'è almeno un evento nella agenda. All'indice `3` si trova la data più vicina al giorno corrente , mentre i tre elementi precedenti hanno le tre date precedenti a quella centrale, e i 4 elementi alla fine della collezioni sono le quattro date successive a quella centrale.
 
 Gli elementi nella collezione `dates_shown` sono stringhe create chiamado il metodo `strftime("%d%B%Y")` su un oggetto DateTime. Invece la data che viene visualizzata deve essere formatata per ogni elemento usando prima `DateTime.parse` per trasformare l'elemento di nuovo in un oggetto DateTime e poi chiamando strftime("%d")` per il numero del giorno del mese o `strftime("%#b")` per il mese.
 
