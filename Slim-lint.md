@@ -18,7 +18,7 @@ Gli errori più comuni sono
 
 ## Righe entro i 72 caratteri
 
-È comune che un tag possa avere numerose classi e quindi superare le 72 colonne a disposizione. Questa eventualità è stata risolta in vari modi, a seconda dei casi
+È comune che un tag possa avere numerose classi e attributi e quindi superare le 72 colonne standard. Questa eventualità è stata risolta in vari modi, a seconda dei casi
 
 ```slim
   .col-lg-2.pt-5.d-ml-flex.align-items-left.justify-content-lg-around
