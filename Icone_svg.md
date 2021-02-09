@@ -1,1 +1,0 @@
-Per inserire un'icona svg occorre seguire la guida sui docs di Bootstrap italia usando l'attributo `href="/images/sprite.svg#"` seguito dall'id dell'icona desiderata. Per saperne di più: https://italia.github.io/bootstrap-italia/docs/utilities/icone/#lista-delle-icone-disponibili
