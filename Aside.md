@@ -1,3 +1,5 @@
+# Sticky Aside
+
 L'aside viene mostrata in due versioni diverse, una per desktop ed una per mobile.
 
 Mentre per la parte desktop l'aside è in `position: sticky` nella colonna sinistra, l'aside per mobile si posiziona come un *accordion* in `position: sticky` sopra il corpo dell'articolo, e rimane fissa in alto quando scrolliamo.
