@@ -5,16 +5,16 @@ Per mantenere qualità nel codice e uniformità nel tempo, è stato adottato un 
 [Slim Lint](https://github.com/sds/slim-lint) è compreso nel bundle con `gem "slim_lint"`.
 
 Sono state adottate delle convenzioni descritte nel file `slim-lint.yml`.
-Riportiamo qui solo alcune soluzioni particolari utilizzate.
+Gli errori più comuni sono:
 
-Gli errori più comuni sono
-
-* Le righe non devono superare i 72 caratteri
-* L'utilizzo di single e double quotes
-* L'ottimizzazione di ruby in mezzo agli slim
+* Le righe oltre le 72 colonne
+* Utilizzo di single e double quotes
+* Ottimizzazione di ruby in mezzo agli slim
 * Controllo dell'indentazione non strutturale
 * Whitespaces e trailing spaces
 * Spaziature in funzioni, parametri e interpolazioni
+
+Riportiamo qui solo alcune soluzioni particolari utilizzate.
 
 ## Righe entro i 72 caratteri
 
@@ -35,3 +35,22 @@ Può essere risolta grazie ad una variabile temporanea che
     div class=classes
       p Testo
 ```
+In alternativa è possibile agire dirattamente sull'attributo class del tag:
+```slim
+  div class=["col-lg-2",
+              "pt-5", "d-ml-flex", "align-items-left",
+              "justify-content-lg-around"].join(" ")
+    p Testo
+```
+
+Per gestire gli attributi, slim permette di raggrupparli tra parentesi quadre e andare su più righe. Il seguente è anche un esempio di *formattazione non strutturale*, ovvero che è assolutamente visuale e, a differenza dell'indentazione dei tag, non compromette l'interpretazione dello slim:
+
+```slim
+  button [aria-controls="accordion-test"
+          aria-expanded="false"
+          data-target="#accordion-test"
+          data-toggle="collapse"
+          role="tab"]
+    span Apri accordion
+```
+
