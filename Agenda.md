@@ -1,7 +1,7 @@
 # Agenda del ministro
 
 I componenti della agenda del ministro sono:
-1. La sezione agenda presente nella homepage a nella pagina ministro
+1. La sezione agenda presente nella homepage e nella pagina ministro
 2. La pagina agenda con l'eleco degli eventi organizzati per mese a partire dal mese corrente
 3. La pagina archivio con l'elenco degli eventi organizzati per mese iniziando dal mese corrente e indietro nel tempo
 4. Le pagine dei singoli eventi
