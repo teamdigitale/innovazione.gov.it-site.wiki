@@ -35,7 +35,7 @@ Se si vuole mostrare un titolo per la sezione di card, è possibile assegnare un
   title: "Sample Title"}
 ```
 
-In più, per gli elementi di tipo `announcement` è possibile passare un booleano per la variabile `hide_shadow` che di default ha il valore `false`.
+Per tutti gli elementi, compresi queli di tipo `announcement` è possibile passare un booleano per la variabile `hide_shadow` che di default ha il valore `false`.
 ```ruby
 = partial "partials/cards-horizontal-list",
   locals: {items: Dato.announcements,
@@ -55,15 +55,15 @@ Invece per gli elementi di tipo`article`, `press_release`, `interview` e `partic
 
 ### Mobile view
 
-Il layout orizontale a 3 colonne viene mostrato con le card inserite dentro uno swiper in mobile con 3 puntini sotto per la paginazione. Lo swiper è inserito richiamando il partial `text-gallery-card` e viene nascosto in desktop.
+Il layout orizontale a 3 colonne viene mostrato con le card inserite dentro uno swiper in mobile con 3 puntini sotto per la paginazione. Lo swiper è inserito con il partial `text-gallery-card` e viene nascosto in desktop.
 
 ### Bottone `Scopri di più`
 
-Centrato sotto la lista orizontale a 3 colonne viene mostrato un bottone con label `Scopri di più`. Come già spiegato, è necessario passare un valore per la variabile `btb_url` quando viene chiamato il partial `cards-horizontal-list` in modo tale che questo valore venga a sua volta passato al partial responsabile di inserire l'url giusto nel bottone.
+Centrato sotto la lista orizontale a 3 colonne viene mostrato un bottone con label `Scopri di più`. Quando si inserisce il partial `cards-horizontal-list` è necessario passare un valore per la variabile `btb_url` in modo tale che questo valore venga a sua volta passato al partial responsabile di inserire l'url giusto nel bottone.
 
 ## 2. Layout verticale
 
-Per inserire un layout con 3 card verticali occorre inserire il partial `cards-vertical-list` passando la collezioni di elementi alla variabile `items`. Come nel caso del layout orizontale, il partial richiama il card appropriato ad ogni tipo di elemento in maniera automatica.
+Per inserire un layout con 3 card verticali occorre inserire il partial `cards-vertical-list` passando la collezioni di elementi alla variabile `items`. Come nel caso del layout orizontale, il partial chiama il card appropriato ad ogni tipo di elemento in maniera automatica.
 
 ### Variabili locali (`locals`)
 
@@ -75,17 +75,17 @@ A differenza del layout orizzontale, il layout verticale non inserisce le card i
 
 ### Bottone `Scopri di più`
 
-In centro sotto la colonna di card viene mostrato un bottone con label `Scopri di più`. Come per il layout orizzontale, anche nel caso del layout verticale è necessario passare un valore per la variabile locale `btb_url` quando viene chiamato il partial `cards-vertical-list` in modo tale che questo valore venga a sua volta passato al parziale responsabile per inserire l'url giusto nel bottone.
+In centro sotto la colonna di card viene mostrato un bottone con label `Scopri di più`. Come per il layout orizzontale, anche nel caso del layout verticale è necessario passare un valore per la variabile `btb_url` quando viene chiamato il partial `cards-vertical-list` in modo tale che questo valore venga a sua volta passato al partial che gestisce il bottone.
 
 ## 3. Layout degli elementi in evidenza
 
 Questi elementi si trovano in alto alla homepage e alla pagina ministro. In questo caso il layout è definito nel partial `featured-news` che ha un control flow per 3 possibilità:
 
-La prima è che ci sia un solo elemento nella sezione featured. In questo caso, l'elemento viene inserito in una card a tutta lunghezza richiamando il parziale `card-featured`.
+La prima è che ci sia un solo elemento nella sezione featured. In questo caso, l'elemento viene inserito in una card a tutta lunghezza usando il parziale `card-featured`.
 
-La seconda possibilità è che ci siano più di un elemento e che il primo dei due nella collezione abbia un'immagine (`image_cover`). In questo caso, l'elemento con l'immagine viene mostrato a sinistra con lunghezza di 8 colonne richiamando il parziale `card-featured`, mentre il secondo viene mostrato a destra, senza immagine, richiamando il parziale `card`.
+La seconda possibilità è che ci siano più di un elemento e che il primo dei due nella collezione abbia un'immagine (`image_cover`). In questo caso, l'elemento con l'immagine viene mostrato a sinistra con lunghezza di 8 colonne tramite il partial `card-featured`, mentre il secondo viene mostrato a destra, senza immagine, tramite il partial `card`.
 
-Infine, se c'è più di un elemento nella collezione ma il primo non ha immagini, vengono mostrate due card con lunghezza di 6 colonne ciascuna richiamando il parziale `card`.
+Infine, se c'è più di un elemento nella collezione ma il primo non ha immagini, vengono mostrate due card con lunghezza di 6 colonne ciascuna usando il parziale `card`.
 
 ### Variabili locali
 
@@ -97,4 +97,4 @@ Quando si inserisce il parziale `featured-news` è possibile passare dei valori 
 
 Gli elementi di tipo `article`, `press_release`, `interview` e `participation` vengono presentati usando lo stesso partial: `card`.
 
-Invece, gli elementi di tipo `announcement` richiamano il partial `card-avvisi-pubblici` e gli elementi di tipo `medium_article` il partial `card-medium-elements`.
+Invece, gli elementi di tipo `announcement` vengono inseriti tramite il partial `card-avvisi-pubblici` e gli elementi di tipo `medium_article` tramite il partial `card-medium-elements`.
