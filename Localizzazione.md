@@ -1,6 +1,10 @@
 La gestione multilingua è abilitata su questi modelli:
 * Articoli
 * Schede generiche
+* Schede Ministro
+* Schede Dipartimento
+* Schede Progetti
+* Schede News
 * Interviste
 * Interventi
 * Comunicati stampa
@@ -18,9 +22,31 @@ Quando una risorsa è stata tradotta in entrambe le lingue, nel frontend viene m
 
 **In lingua inglese sono omessi i seguenti contenuti della pagina: Argomenti, Potrebbero Interessarti, Elenco degli Argomenti prima del footer.**
 
-Il layout (header e footer) del frontend rimane con labels in italiano anche in lingua inglese.
-
 Sono generati automaticamente i metatag nell'head per istruire i motori di ricerca riguardo alla presenza della stessa risorsa in una lingua diversa.
+
+## Header e footer con lingua italiana
+
+I partials di layout `site-nav.html.slim` e `site-footer.html.slim` sono forzati in lingua italiana tramite `I18n.with_locale(:it)`. Questo permette di mostrare sia label che link solamente a pagine italiane.
+
+```ruby
+- I18n.with_locale(:it)
+  header.it-header-wrapper data-datocms-noindex=true lang="it"
+    .it-header-slim-wrapper.px-0
+      .container
+        .row
+          .col-12
+            .it-header-slim-wrapper-content.px-2
+              = link_to t("owner_name"),
+                "//www.governo.it/",
+                target: "_blank",
+                rel: "noopener",
+                class: "navbar-brand font-weight-semibold"
+
+    .it-nav-wrapper
+      .it-header-center-wrapper
+        .container
+   [...]
+```
 
 
 ## Rendere un modello traducibile
