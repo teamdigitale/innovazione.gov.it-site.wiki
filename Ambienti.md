@@ -5,7 +5,7 @@ Il sito è disponibile pubblicamente su tre ambienti:
 L'ambiente di sviluppo interno serve per testare le feature ancora in lavorazione e fa uso del branch `develop`. Per l'ambiente di sviluppo interno, sono impostate su Vercel le seguenti variabili d'ambiente:
 
 * `BUILD_ENV = development` (fa sì che durante la build vengano usate le API di DatoCMS per ottenere anche i contenuti in "bozza")
-* `BASE_URL = https://staging-mid-git-develop.vercel.app/` (il dominio dell'ambiente di sviluppo interno, visibile su Vercel)
+* `BASE_URL = *****` (il dominio dell'ambiente di sviluppo interno, visibile su Vercel)
 * `DATO_API_TOKEN = *****` (secret su Vercel)
 
 Si può ripubblicare l'ambiente facendo push su `develop` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di sviluppo interno"
