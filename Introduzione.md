@@ -1,5 +1,3 @@
-Questa è la documentazione tecnica del sito web del Ministro per l'innovazione tecnologica e la transizione digitale.
-
 ## Come iniziare
 
 Il progetto è compilato attraverso il generatore di siti statici [Middleman](https://middlemanapp.com/).
@@ -31,19 +29,32 @@ Il sito può essere testato in ambiente locale eseguendo il seguente comando:
 In questo modo il sito sarà disponibile all’indirizzo http://localhost:4567/.
 
 ## Sviluppo con docker
+
 È possibile compilare il container eseguendo il seguente comando:
-`docker build . -t innovazione.gov.it`
+
+```
+docker build . -t innovazione.gov.it
+```
 
 Assicurarsi di avere il proprio file `.env` correttamente popolato e poi eseguire:
-`docker run -it --rm -p4567:4567 --env-file .env innovazione.gov.it --name innovazione.gov.it`
+
+```
+docker run -it --rm -p4567:4567 --env-file .env innovazione.gov.it --name innovazione.gov.it
+```
 
 Per utilizzare `docker-compose` sarà necessario aggiornare il proprio file di env con i corretti
 UID e GID utilizzando il seguente comando:
-`echo RUNAS=$(id -u):$(id -g) >> .env`
+
+```
+echo RUNAS=$(id -u):$(id -g) >> .env
+```
 
 Assicurarsi che il `.env` sia corretto e quindi eseguire:
-`docker-compose up`
+
+```
+docker-compose up
+```
 
 ## Maggiori informazioni
 
-Per ulteriori dettagli di implementazione del sito sono reperibili nel menù laterale
+Per ulteriori dettagli di implementazione del sito sono reperibili nel menù laterale.
