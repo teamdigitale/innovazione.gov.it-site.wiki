@@ -1,3 +1,10 @@
+## Gemfile
+
+Ogni progetto generato con `Middleman` ha un Bundler `Gemfile` dove vengono specificate le dipendenze. Siccome lo stesso `Middleman` è una `gem` di Ruby, essa viene definita (insieme alla versione di Middleman in uso) nel `Gemfile`.
+
+Tutte le altre librerie e plugins `gem` in uso dentro il progetto si trovano nel `Gemfile`.
+
+
 ## Struttura file Middleman
 
 ```
