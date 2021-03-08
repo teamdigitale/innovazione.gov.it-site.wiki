@@ -1,4 +1,4 @@
-# Classi CSS custom: .mid-
+## Classi CSS custom: .mid-
 
 Per quanto possibile sono state usate le classi disbonibili su Bootstrap Italia.
 
