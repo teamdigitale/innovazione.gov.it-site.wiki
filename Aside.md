@@ -1,4 +1,4 @@
-# Sticky Aside
+# Aside
 
 L'aside viene mostrata in due versioni diverse, una per desktop ed una per mobile.
 
@@ -44,7 +44,7 @@ Descriviamo queste variabili:
 Il loop dopo controlla tra i titoli dei blocchi e, in caso trovasse almeno un titolo, aggiorna la variabile **any_title_present**.
 
 ## Contenuto condiviso
-Essendo fondamentalmente due componenti diverss, lo slim cambierà sostanzialmente, ma la parte di contenuti è condivisa dalla variabile `content`, che usa il metodo `capture` per immagazzinare dello slim che verrà usato in entrambi i componenti.
+Essendo fondamentalmente due componenti diversi, lo slim cambierà sostanzialmente, ma la parte di contenuti è condivisa dalla variabile `content`, che usa il metodo `capture` per immagazzinare dello slim che verrà usato in entrambi i componenti.
 
 ``` ruby
 - content = capture
