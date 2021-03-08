@@ -30,4 +30,4 @@ In questo modo il sito sarà disponibile all’indirizzo http://localhost:4567/.
 
 ## Maggiori informazioni
 
-Per ulteriori dettagli di implementazione del sito sono reperibili nel menù laterale.
+Per ulteriori dettagli di implementazione del sito si può fare riferimento al menù laterale.
