@@ -1,3 +1,5 @@
+# Ambienti
+
 Il sito è disponibile pubblicamente su tre ambienti:
 
 ## Ambiente di sviluppo interno
@@ -10,7 +12,7 @@ L'ambiente di sviluppo interno serve per testare le feature ancora in lavorazion
 
 Si può ripubblicare l'ambiente facendo push su `develop` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di sviluppo interno"
 
-## Ambiente di staging (o pre-produzione)
+## Ambiente di staging
 
 L'ambiente di staging (o pre-produzione) fa uso del branch `main` e quindi il codice sorgente è sempre allineato con l'ambiente di produzione. Questo ambiente serve per i redattori poiché utilizza i contenuti di DatoCMS ancora "in bozza". Per l'ambiente di staging, sono impostate su Vercel le seguenti variabili d'ambiente:
 
@@ -29,3 +31,12 @@ Per l'ambiente di staging, sono impostate su GitHub le seguenti variabili d'ambi
 * `DATO_API_TOKEN = *****` (secret su GitHub)
 
 Si può ripubblicare l'ambiente facendo push su `main` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di produzione"
+
+## Riassunto
+
+| Ambiente | Branch git | Contenuti | Dove | Trigger di build |
+| --- | --- | --- | --- | --- |
+| Ambiente di sviluppo interno | `develop` | Contenuti _pubblicati_ & _bozze_ | Vercel ("Preview" Deployment) | <ul><li>Push in `develop`</li><li>Trigger "Ambiente di sviluppo" di DatoCMS</li></ul> |
+| Ambiente di staging | `main` | Contenuti _pubblicati_ & _bozze_ | Vercel ("Production" Deployment) | <ul><li>Merge di `main`</li><li>Trigger "STAGING" di DatoCMS</li></ul> |
+| Ambiente di produzione | `main` | Contenuti _pubblicati_ | GitHub Pages | <ul><li>Merge di `main`</li><li>Trigger "PRODUZIONE" di DatoCMS</li></ul> |
+|| Feature branch | Contenuti _pubblicati_ & _bozze_ | Vercel ("Preview" Deployment) | <ul><li>Nuova PR</li><li>Push su feature branch</li></ul>|
