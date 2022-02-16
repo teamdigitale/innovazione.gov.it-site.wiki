@@ -1,4 +1,4 @@
-La ricerca del progetto è una funzione offerta da DatoCMS. Per una spiegazione dettagliata del fuzionamento conslutare la guida ufficiale https://www.datocms.com/docs/site-search
+La ricerca del progetto è una funzione offerta da DatoCMS. Per una spiegazione dettagliata del fuzionamento consultare la guida ufficiale https://www.datocms.com/docs/site-search
 
 ## Componente di ricerca
 Il progetto include una versione customizzata del widget di ricerca offerto da DatoCMS https://github.com/datocms/datocms-search
