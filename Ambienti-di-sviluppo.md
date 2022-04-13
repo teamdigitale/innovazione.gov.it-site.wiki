@@ -39,4 +39,5 @@ Si può ripubblicare l'ambiente facendo push su `main` oppure su DatoCMS attrave
 || Feature branch | Contenuti _pubblicati_ & _bozze_ | Vercel ("Preview" Deployment) | <ul><li>Nuova PR</li><li>Push su feature branch</li></ul>|
 | Ambiente di sviluppo interno | `develop` | Contenuti _pubblicati_ & _bozze_ | Vercel ("Preview" Deployment) | <ul><li>Push in `develop`</li><li>Trigger "Ambiente di sviluppo" di DatoCMS</li></ul> |
 | Ambiente di staging | `main` | Contenuti _pubblicati_ & _bozze_ | Vercel ("Production" Deployment) | <ul><li>Merge di `main`</li><li>Trigger "STAGING" di DatoCMS</li></ul> |
+| Ambiente di pre-produzione | `main` | Contenuti _pubblicati_ | Vercel - Progetto `innovazione-gov-it-preprod` ("Production" Deployment) | <ul><li>Merge di `main`</li></ul> |
 | Ambiente di produzione | `main` | Contenuti _pubblicati_ | GitHub Pages | <ul><li>Trigger "PRODUZIONE" di DatoCMS</li></ul> |
