@@ -14,13 +14,25 @@ Si può ripubblicare l'ambiente facendo push su `develop` oppure su DatoCMS attr
 
 ## Ambiente di staging
 
-L'ambiente di staging (o pre-produzione) fa uso del branch `main` e quindi il codice sorgente è sempre allineato con l'ambiente di produzione. Questo ambiente serve per i redattori poiché utilizza i contenuti di DatoCMS ancora "in bozza". Per l'ambiente di staging, sono impostate su Vercel le seguenti variabili d'ambiente:
+L'ambiente di staging fa uso del branch `main` e quindi il codice sorgente è sempre allineato con l'ambiente di produzione. Questo ambiente serve per i redattori poiché utilizza i contenuti di DatoCMS ancora "in bozza". Per l'ambiente di staging, sono impostate su Vercel le seguenti variabili d'ambiente:
 
 * `BUILD_ENV = development` (fa sì che durante la build vengano usate le API di DatoCMS per ottenere anche i contenuti in "bozza")
 * `BASE_URL = *****` (il dominio dell'ambiente di staging, visibile su Vercel)
 * `DATO_API_TOKEN = *****` (secret su Vercel)
 
 Si può ripubblicare l'ambiente facendo push su `main` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di staging"
+
+## Ambiente di pre-produzione
+
+L'ambiente di pre-produzione serve come verifica dopo una release da parte di chi sviluppa.
+
+Sono impostate su Vercel le seguenti variabili d'ambiente (nel progetto `innovazione-gov-it-preprod`, diverso dagli altri ambienti perché Vercel non permette di fare build di uno stesso branch con variabili ambientali diverse):
+
+* `BUILD_ENV = production` (fa sì che durante la build vengano usate le API di DatoCMS per ottenere soltanto i contenuti pubblicati)
+* `BASE_URL = *****` (il dominio di pre-produzione, visibile su Vercel)
+* `DATO_API_TOKEN = *****` (secret su Vercel)
+
+Si può ripubblicare l'ambiente facendo push su `main`.
 
 ## Ambiente di produzione
 
