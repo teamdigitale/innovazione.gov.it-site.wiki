@@ -2,7 +2,7 @@
 
 Il sito è disponibile pubblicamente su tre ambienti:
 
-## Ambiente di sviluppo interno
+## Ambiente di sviluppo interno (Vercel)
 
 L'ambiente di sviluppo interno serve per testare le feature ancora in lavorazione e fa uso del branch `develop`. Per l'ambiente di sviluppo interno, sono impostate su Vercel le seguenti variabili d'ambiente:
 
@@ -12,7 +12,7 @@ L'ambiente di sviluppo interno serve per testare le feature ancora in lavorazion
 
 Si può ripubblicare l'ambiente facendo push su `develop` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di sviluppo interno"
 
-## Ambiente di staging
+## Ambiente di staging (Vercel)
 
 L'ambiente di staging fa uso del branch `main` e quindi il codice sorgente è sempre allineato con l'ambiente di produzione. Questo ambiente serve per i redattori poiché utilizza i contenuti di DatoCMS ancora "in bozza". Per l'ambiente di staging, sono impostate su Vercel le seguenti variabili d'ambiente:
 
@@ -22,7 +22,7 @@ L'ambiente di staging fa uso del branch `main` e quindi il codice sorgente è se
 
 Si può ripubblicare l'ambiente facendo push su `main` oppure su DatoCMS attraverso il link "Pubblicazione su ambiente di staging"
 
-## Ambiente di pre-produzione
+## Ambiente di pre-produzione (Vercel)
 
 L'ambiente di pre-produzione serve come verifica dopo una release da parte di chi sviluppa.
 
@@ -34,7 +34,7 @@ Sono impostate su Vercel le seguenti variabili d'ambiente (nel progetto `innovaz
 
 Si può ripubblicare l'ambiente facendo push su `main`.
 
-## Ambiente di produzione
+## Ambiente di produzione (GitHub Pages)
 
 Per l'ambiente di staging, sono impostate su GitHub le seguenti variabili d'ambiente e la build avviene attraverso GitHub Actions:
 
